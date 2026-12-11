@@ -8,9 +8,8 @@
   let point-radius = 0.15
   let line-thickness = 1.5pt
   let arrow-style = (
-    mark: (end: "stealth"),
+    mark: (end: "stealth", fill: black),
     stroke: black + line-thickness,
-    fill: black,
   )
   let hull-style = (stroke: blue.darken(20%) + 2.5pt)
   let hyp-hull-style = (
